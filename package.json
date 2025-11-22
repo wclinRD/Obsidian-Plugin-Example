@@ -1,0 +1,16 @@
+{
+  "name": "ai-stock",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --platform=node --external:obsidian --outfile=main.js",
+    "dev": "esbuild src/main.js --bundle --platform=node --external:obsidian --outfile=main.js --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "esbuild": "^0.27.0"
+  }
+}

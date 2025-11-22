@@ -1,0 +1,22 @@
+{
+  "stockCode": "006208, 0050, 0056, 00878, 00919, 00918",
+  "ollamaUrl": "http://localhost:11434/api/chat",
+  "model": "gpt-oss:latest",
+  "responseLanguage": "zh-TW",
+  "openIn": "tab",
+  "historyDays": 90,
+  "exportFolder": "Stock Reports",
+  "watchedStocks": [
+    "tse_2330.tw",
+    "tse_0050.tw"
+  ],
+  "updateInterval": 30,
+  "updateUnit": "秒",
+  "visibleColumns": [
+    "代號",
+    "名稱",
+    "成交價",
+    "漲跌幅%",
+    "成交量"
+  ]
+}

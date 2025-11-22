@@ -1,0 +1,11 @@
+{
+	"id": "hello-world-plugin",
+	"name": "Hello World Plugin",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "A simple Hello World plugin for Obsidian.",
+	"author": "您的作者名稱",
+	"authorUrl": "您的個人網站或 GitHub URL (可選)",
+	"fundingUrl": "您的贊助連結 (可選)",
+	"isDesktopOnly": true
+}
